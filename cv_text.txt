@@ -1,0 +1,58 @@
+B Sai Vinay 
+LinkedIn: linkedin.com/in/saivinay-billakanti/ Email: billakantisaivinay943@gmail.com 
+GitHub: github.com/SAIVINAY983  Mobile: +91 6304239983 
+SKILLS 
+Languages: JavaScript, Java 
+Frontend: HTML, CSS, Tailwind CSS, React.js 
+Backend: Node.js, Express.js, MongoDB, REST APIs, SQL 
+Tools: MongoDB Atlas, Git, GitHub, JWT 
+Soft Skills: Communication, Problem-Solving, Team Collaboration, Time Management, Adaptability 
+PROJECTS 
+Grama Vidya-Rural Education| GitHub Oct’ 25-Dec’ 25 
+• Developed a scalable rural education platform to enhanced digital access and academic management in 
+underserved communities 
+• Implemented secure authentication (signup, login, logout) and role-based access control, including admin login with 
+full CRUD operations 
+• Designed and developed a full-stack web application using React.js, Node.js, and SQL with secure 
+authentication and role-based dashboards 
+• Improved digital learning accessibility and streamline academic management through secure, centralized, 
+and scalable system implementation 
+Tech Stack: React, Node.js, Express.js, MongoDB, JavaScript, Tailwind CSS, JWT-based Authentication 
+Cryptocurrency Chatbot | GitHub Mar’ 24-May’ 24 
+• Engineered an intelligent cryptocurrency chatbot to provide real-time market insights, price information, and 
+automated user interaction 
+• Architected a  responsive crypto chatbot using React.js and Python to process queries and fetch real- time 
+market data 
+• Optimized user decision-making by delivering instant crypto price updates, market trends, and 
+automated conversational support through a scalable and interactive full-stack application 
+Tech Stack: React, HTML, Tailwind CSS, python 
+Customer service and Feedback Form | GitHub Aug’ 23-Dec’ 23 
+• Established an interactive customer service platform to collect, manage, and analyze user feedback efficiently 
+• Constructed a responsive web-based feedback form using HTML and CSS while integrating JavaScript for 
+form validation, dynamic input handling, and real-time user interaction 
+• Streamlined customer engagement by reducing manual processing and accelerated service response efficiency 
+Tech Stack: Html, CSS, Java Script 
+TRAINING 
+Advance Network Summer Training Program - Lovely Professional University | Certificate Jun’ 25 - Jul’ 25 
+• Completed Designing and implementing a scalable next-generation networking framework using Cisco technologies 
+to optimize bandwidth utilization, reduce latency, and enhance network reliability  
+• Configured and simulated enterprise-level network topologies using Cisco Packet Tracer and Cisco routing and 
+switching technologies to analyze traffic flow and network performance  
+• Enhanced network efficiency by implementing optimized routing protocols and secure configurations using Cisco tools 
+CERTIFICATES 
+Full Stack Development | GeeksforGeeks Nov’ 25 
+ChatGPT- 4 Prompt Engineering: ChatGPT, Generative AI & LLM | Infosys Aug’ 25 
+The Bits and Bytes of Computer Networking| Coursera Aug’ 24 
+Responsive Web Design | FreeCodeCamp Oct’ 23 
+ACHIEVEMENT 
+• Developed strong analytical thinking and problem-solving skills through regular coding practice 
+• Achieved 5 Star rating HackerRank for strong coding skills 
+• Solved 100+ LeetCode problems build a strong foundation in coding 
+EDUCATION 
+Lovely Professional University Phagwara, Punjab 
+Bachelor of Technology - Computer Science and Engineering; CGPA:6.5 Aug’ 2023-Present 
+CV Raman Junior College Wanaparthy, Telangana 
+Intermediate; Percentage: 96.4% Apr’ 2022 - Mar’ 2023 
+ 
+Annus’s Academy High School Wanaparthy, Telangana 
+Matriculation; Percentage: 100% Apr’ 2020 - Mar’ 2021 
