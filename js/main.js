@@ -1,39 +1,4 @@
 document.addEventListener('DOMContentLoaded', () => {
-    // Mobile Navigation Toggle
-    const hamburger = document.querySelector('.hamburger');
-    const navMenu = document.querySelector('.nav-menu');
-
-    if (hamburger) {
-        hamburger.addEventListener('click', () => {
-            hamburger.classList.toggle('active');
-            navMenu.classList.toggle('active');
-        });
-    }
-
-    // Close mobile menu when a link is clicked
-    document.querySelectorAll('.nav-link').forEach(n => n.addEventListener('click', () => {
-        hamburger.classList.remove('active');
-        navMenu.classList.remove('active');
-    }));
-
-    // Scroll Animations (Intersection Observer)
-    const observerOptions = {
-        threshold: 0.1
-    };
-
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('active');
-            }
-        });
-    }, observerOptions);
-
-
-    const revealElements = document.querySelectorAll('.reveal');
-    revealElements.forEach(el => observer.observe(el));
-
-
     // Open CV using JavaScript
     const btns = document.querySelectorAll('.view-cv-trigger');
     const pdfPath = 'assets/cv.pdf';
@@ -128,4 +93,83 @@ document.addEventListener('DOMContentLoaded', () => {
         type();
     }
 
+    // Skills Filtering Logic
+    const filterBtns = document.querySelectorAll('.skill-filter-btn');
+    const skillSections = document.querySelectorAll('.skill-section');
+
+    filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            // Remove active class from all buttons
+            filterBtns.forEach(b => b.classList.remove('active'));
+            // Add active class to clicked button
+            btn.classList.add('active');
+
+            const filter = btn.getAttribute('data-filter');
+
+            skillSections.forEach(section => {
+                const category = section.getAttribute('data-category');
+                
+                if (filter === 'all' || category === filter || category === 'all') {
+                    section.classList.remove('hidden');
+                    // Trigger reveal for newly shown sections
+                    setTimeout(() => {
+                        section.classList.add('active');
+                    }, 100);
+                } else {
+                    section.classList.add('hidden');
+                }
+            });
+        });
+    });
+
+    // Projects Filtering Logic
+    const projectFilterBtns = document.querySelectorAll('.project-filter-btn');
+    const projectCards = document.querySelectorAll('.project-card');
+
+    projectFilterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            // Remove active class from all buttons
+            projectFilterBtns.forEach(b => b.classList.remove('active'));
+            // Add active class to clicked button
+            btn.classList.add('active');
+
+            const filter = btn.getAttribute('data-filter');
+
+            projectCards.forEach(card => {
+                const categories = card.getAttribute('data-category').split(' ');
+                
+                if (filter === 'all' || categories.includes(filter)) {
+                    card.classList.remove('hidden');
+                    // Trigger reveal for newly shown cards
+                    setTimeout(() => {
+                        card.classList.add('active');
+                    }, 100);
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+        });
+    });
+
+});
+
+// Reveal Animation on Scroll
+document.addEventListener('DOMContentLoaded', () => {
+    const reveals = document.querySelectorAll('.reveal');
+
+    function reveal() {
+        for (let i = 0; i < reveals.length; i++) {
+            const windowHeight = window.innerHeight;
+            const elementTop = reveals[i].getBoundingClientRect().top;
+            const elementVisible = 100;
+
+            if (elementTop < windowHeight - elementVisible) {
+                reveals[i].classList.add('active');
+            }
+        }
+    }
+
+    window.addEventListener('scroll', reveal);
+    // Trigger once on load
+    reveal();
 });
